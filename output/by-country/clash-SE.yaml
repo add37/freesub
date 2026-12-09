@@ -12,43 +12,21 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
 - name: 🇸🇪 瑞典 (Sweden) 02 - xiaohe
-  server: 62.93.166.155
-  port: 52014
+  server: 88.216.130.35
+  port: 443
   udp: true
   type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
+  uuid: 8b557c27-da14-4947-92d5-bbb75283c1b4
   tls: true
   reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
-  client-fingerprint: firefox
-- name: 🇸🇪 瑞典 (Sweden) 03 - xiaohe
-  server: 62.93.166.168
-  port: 52014
-  udp: true
-  type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  flow: xtls-rprx-vision
-  tls: true
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-  servername: cloudflare.com
+    public-key: YbYk6IadxlJdeIXtZdTiMYqy1rSXUpUYcKzZJKzVjRg
+    short-id: 1ffa7edc68cbee82
+  servername: store.shiftsforge.com
   client-fingerprint: chrome
-- name: 🇸🇪 瑞典 (Sweden) 04 - xiaohe
-  server: 62.93.166.184
-  port: 1270
-  udp: true
-  type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  tls: true
-  servername: xmfhlpy.com
-  skip-cert-verify: false
-- name: 🇸🇪 瑞典 (Sweden) 05 - xiaohe
+  network: grpc
+  grpc-opts:
+    grpc-service-name: sync.v1.RelayService
+- name: 🇸🇪 瑞典 (Sweden) 03 - xiaohe
   server: 88.216.130.52
   port: 443
   udp: true
@@ -63,6 +41,28 @@ proxies:
   network: grpc
   grpc-opts:
     grpc-service-name: api.v1.StreamService
+- name: 🇸🇪 瑞典 (Sweden) 04 - xiaohe
+  server: 138.199.55.230
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
+- name: 🇸🇪 瑞典 (Sweden) 05 - xiaohe
+  server: 62.93.166.184
+  port: 1270
+  udp: true
+  type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  tls: true
+  servername: xmfhlpy.com
+  skip-cert-verify: false
 - name: 🇸🇪 瑞典 (Sweden) 06 - xiaohe
   server: 138.124.86.230
   port: 48115
@@ -76,19 +76,11 @@ proxies:
   grpc-opts:
     grpc-service-name: 138-124-86-230-sslip-io
 - name: 🇸🇪 瑞典 (Sweden) 07 - xiaohe
-  server: 177.3.209.250
-  port: 443
-  udp: true
-  type: hysteria2
-  password: 9ee33b58-056f-403a-bca7-4949d8fd0e36
-  sni: buketmoi.online
-  skip-cert-verify: true
-- name: 🇸🇪 瑞典 (Sweden) 08 - xiaohe
-  server: 212.2.36.103
+  server: 136.148.213.56
   port: 443
   udp: true
   type: vless
-  uuid: 6b15d456-3843-411d-9812-da7a57df4e0a
+  uuid: aa6585db-b3fc-471b-9bff-3edbf7d24151
   flow: xtls-rprx-vision
   tls: true
   reality-opts:
@@ -96,6 +88,19 @@ proxies:
     short-id: a712c20c9ae9fc24
   servername: e9cc2et.se-p1.hopnode.icu
   client-fingerprint: firefox
+- name: 🇸🇪 瑞典 (Sweden) 08 - xiaohe
+  server: 62.93.166.168
+  port: 52014
+  udp: true
+  type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+  servername: cloudflare.com
+  client-fingerprint: chrome
 - name: 🇸🇪 瑞典 (Sweden) 09 - xiaohe
   server: 177.3.209.36
   port: 443
@@ -112,6 +117,18 @@ proxies:
     headers:
       Host: se3.mmgse.dynv6.net
 - name: 🇸🇪 瑞典 (Sweden) 10 - xiaohe
+  server: 150.241.87.52
+  port: 443
+  udp: true
+  type: vless
+  uuid: ecc0e60a-f2cc-4266-8353-b228df89730a
+  flow: xtls-rprx-vision
+  tls: true
+  reality-opts:
+    public-key: GBO_paFyK9FihgPMH8r_vHa4IKMkSGfvAQ2fhPK_1H4
+  servername: pl.galacticworld.online
+  client-fingerprint: chrome
+- name: 🇸🇪 瑞典 (Sweden) 11 - xiaohe
   server: 94.185.83.38
   port: 443
   udp: true
@@ -139,6 +156,7 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 08 - xiaohe
   - 🇸🇪 瑞典 (Sweden) 09 - xiaohe
   - 🇸🇪 瑞典 (Sweden) 10 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 11 - xiaohe
 - name: AUTO
   type: url-test
   url: https://www.gstatic.com/generate_204
@@ -154,5 +172,6 @@ proxy-groups:
   - 🇸🇪 瑞典 (Sweden) 08 - xiaohe
   - 🇸🇪 瑞典 (Sweden) 09 - xiaohe
   - 🇸🇪 瑞典 (Sweden) 10 - xiaohe
+  - 🇸🇪 瑞典 (Sweden) 11 - xiaohe
 rules:
 - MATCH,PROXIES
