@@ -36,7 +36,11 @@
         "insecure": false,
         "alpn": [
           "http/1.1"
-        ]
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "edge"
+        }
       },
       "transport": {
         "type": "grpc"
@@ -45,9 +49,9 @@
     {
       "type": "trojan",
       "tag": "🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe",
-      "server": "132.243.223.7",
+      "server": "31.77.138.59",
       "server_port": 443,
-      "password": "RYu8qCUwDP80Ts6d36977u6o0ea1qb0U",
+      "password": "wmE07TDrSE4z1-c6weJurQP827HLp6wQ",
       "tls": {
         "enabled": true,
         "server_name": "fl.global-cdn.org",
@@ -66,31 +70,27 @@
       }
     },
     {
-      "type": "trojan",
+      "type": "vless",
       "tag": "🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe",
-      "server": "156.226.174.41",
-      "server_port": 3232,
-      "password": "afb659e0-ffab-471e-b682-696f8c5b3c47",
+      "server": "ec5a2bg.es2.hopnode.icu",
+      "server_port": 443,
+      "uuid": "55bd4521-3f45-4749-9855-6f37d0140984",
       "tls": {
         "enabled": true,
-        "server_name": "t29.emnode.top",
-        "insecure": false
-      }
-    },
-    {
-      "type": "trojan",
-      "tag": "🇸🇨 塞舌尔 (Seychelles) 05 - xiaohe",
-      "server": "t21.emnode.top",
-      "server_port": 8773,
-      "password": "afb659e0-ffab-471e-b682-696f8c5b3c47",
-      "tls": {
-        "enabled": true,
-        "server_name": "t21.emnode.top",
-        "insecure": false,
+        "server_name": "ec5a2bg.es2.hopnode.icu",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "1NW9DQLSRIp0w5yRRxl6MIBwfG9N_qFC_wmOeLxZRy8",
+          "short_id": "5bdc33e6167b1475"
         }
+      },
+      "transport": {
+        "type": "grpc",
+        "service_name": "fbff9296e4c2"
       }
     },
     {
@@ -101,8 +101,7 @@
         "🇸🇨 塞舌尔 (Seychelles) 01 - xiaohe",
         "🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe",
         "🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe",
-        "🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe",
-        "🇸🇨 塞舌尔 (Seychelles) 05 - xiaohe"
+        "🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe"
       ]
     },
     {
@@ -112,8 +111,7 @@
         "🇸🇨 塞舌尔 (Seychelles) 01 - xiaohe",
         "🇸🇨 塞舌尔 (Seychelles) 02 - xiaohe",
         "🇸🇨 塞舌尔 (Seychelles) 03 - xiaohe",
-        "🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe",
-        "🇸🇨 塞舌尔 (Seychelles) 05 - xiaohe"
+        "🇸🇨 塞舌尔 (Seychelles) 04 - xiaohe"
       ],
       "url": "https://www.gstatic.com/generate_204"
     },
